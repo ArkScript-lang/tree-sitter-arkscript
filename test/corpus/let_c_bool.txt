@@ -1,0 +1,12 @@
+==========
+let c bool
+==========
+
+(let c true)
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (bool)))

@@ -1,0 +1,11 @@
+(import std.Test :a :b)
+(let a 1)
+(mut foo (fun (a (mut b) (ref c) &d) {
+  [1 2 3]
+  (append a 5)
+  (while true (+ 1 2))
+  (if 1 2 3) }))
+(macro a 5)
+(macro b (c ...d) e)
+(del g)
+(print a.b.c r"\a\b\c" d e "ab\"\\cd")

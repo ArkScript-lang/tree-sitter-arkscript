@@ -1,0 +1,48 @@
+====
+loop
+====
+
+(while (!= acc (len data)) {
+  (mut d (@ data acc))
+
+  # by putting in it closures that captured d, an element of `data`
+  # and call the function egg on it
+  (set callbacks (append callbacks (fun (&d) (egg d))))
+  (set acc (+ 1 acc)) })
+
+---
+
+(source_file
+  (loop
+    (function_call
+      (identifier)
+      (identifier)
+      (function_call
+        (identifier)
+        (identifier)))
+    (block
+      (variable_def
+        (identifier)
+        (function_call
+          (identifier)
+          (identifier)
+          (identifier)))
+      (comment)
+      (comment)
+      (variable_def
+        (identifier)
+        (function_call
+          (identifier)
+          (identifier)
+          (function_node
+            (parameter_list
+              (capture))
+            (function_call
+              (identifier)
+              (identifier)))))
+      (variable_def
+        (identifier)
+        (function_call
+          (identifier)
+          (number)
+          (identifier))))))

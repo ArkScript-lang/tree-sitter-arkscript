@@ -1,0 +1,12 @@
+=========
+set f nil
+=========
+
+(mut f ())
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (nil)))

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "arkscript",
+      "camelcase": "ArkScript",
+      "title": "ArkScript",
+      "scope": "source.ark",
+      "file-types": [
+        "ark"
+      ],
+      "injection-regex": "^arkscript$",
+      "class-name": "TreeSitterArkscript",
+      "highlights": "queries/highlights.scm",
+      "locals": "queries/locals.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "A small, lisp-inspired, functional scripting language",
+    "authors": [
+      {
+        "name": "Lexy Plateau",
+        "email": "lexy@elranet.eu",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/ArkScript-lang/tree-sitter-arkscript",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "java": false,
+    "node": true,
+    "python": false,
+    "rust": false,
+    "swift": false,
+    "zig": false
+  }
+}

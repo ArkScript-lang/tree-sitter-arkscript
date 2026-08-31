@@ -1,0 +1,14 @@
+==============
+set g function
+==============
+
+(set g (fun () ()))
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (function_node
+      (parameter_list)
+      (nil))))

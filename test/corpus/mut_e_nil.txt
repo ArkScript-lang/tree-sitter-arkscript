@@ -1,0 +1,12 @@
+=========
+mut e nil
+=========
+
+(mut e nil)
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (nil)))

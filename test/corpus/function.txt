@@ -1,0 +1,18 @@
+========
+function
+========
+
+(fun (a (mut b) (ref c) &d) ())
+
+---
+
+(source_file
+  (function_node
+    (parameter_list
+      (identifier)
+      (mut_arg
+        (identifier))
+      (ref_arg
+        (identifier))
+      (capture))
+    (nil)))

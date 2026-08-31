@@ -1,0 +1,12 @@
+============
+let b string
+============
+
+(let b "hello")
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (string)))

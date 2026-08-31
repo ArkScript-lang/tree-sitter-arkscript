@@ -1,0 +1,12 @@
+==========
+let a num
+==========
+
+(let a 1)
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (number)))

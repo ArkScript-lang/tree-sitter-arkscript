@@ -1,0 +1,15 @@
+===================
+mut d function call
+===================
+
+(mut d (@ data acc))
+
+---
+
+(source_file
+  (variable_def
+    (identifier)
+    (function_call
+      (identifier)
+      (identifier)
+      (identifier))))

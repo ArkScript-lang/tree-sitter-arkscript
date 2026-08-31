@@ -1,0 +1,14 @@
+=============
+function call
+=============
+
+(foo 1 2 3)
+
+---
+
+(source_file
+  (function_call
+    (identifier)
+    (number)
+    (number)
+    (number)))

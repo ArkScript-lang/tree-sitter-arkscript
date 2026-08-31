@@ -1,0 +1,16 @@
+====================
+nested function call
+====================
+
+((foo 1 2) bar "egg")
+
+---
+
+(source_file
+  (function_call
+    (function_call
+      (identifier)
+      (number)
+      (number))
+    (identifier)
+    (string)))

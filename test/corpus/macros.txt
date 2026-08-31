@@ -1,0 +1,99 @@
+======
+macros
+======
+
+(macro foo (a b) (+ a b))
+(macro defun (name args body) (let name (fun args body)))
+
+(macro var 12)
+(macro test (+ 1 2 3))
+
+($if (and true true)
+  (print "This was executed in a if macro, testing (and true true)")
+  (print "You shouldn't see this (bis)"))
+
+(macro one (...args) (print args " => " (@ args 1)))
+(macro -> (arg fn1 ...fn) {
+  ($if (> ($len fn) 0)
+    (-> (fn1 arg) ...fn)
+    (fn1 arg)) })
+
+---
+
+(source_file
+  (macro
+    (identifier)
+    (macro_parameter_list
+      (identifier)
+      (identifier))
+    (function_call
+      (identifier)
+      (identifier)
+      (identifier)))
+  (macro
+    (identifier)
+    (macro_parameter_list
+      (identifier)
+      (identifier)
+      (identifier))
+    (variable_def
+      (identifier)
+      (function_node
+        (identifier)
+        (identifier))))
+  (macro
+    (identifier)
+    (number))
+  (macro
+    (identifier)
+    (function_call
+      (identifier)
+      (number)
+      (number)
+      (number)))
+  (macro_condition
+    (function_call
+      (identifier)
+      (bool)
+      (bool))
+    (function_call
+      (identifier)
+      (string))
+    (function_call
+      (identifier)
+      (string)))
+  (macro
+    (identifier)
+    (macro_parameter_list
+      (spread))
+    (function_call
+      (identifier)
+      (identifier)
+      (string)
+      (function_call
+        (identifier)
+        (identifier)
+        (number))))
+  (macro
+    (identifier)
+    (macro_parameter_list
+      (identifier)
+      (identifier)
+      (spread))
+    (block
+      (macro_condition
+        (function_call
+          (identifier)
+          (function_call
+            (identifier)
+            (identifier))
+          (number))
+        (function_call
+          (identifier)
+          (function_call
+            (identifier)
+            (identifier))
+          (spread))
+        (function_call
+          (identifier)
+          (identifier))))))
